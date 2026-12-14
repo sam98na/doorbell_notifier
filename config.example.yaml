@@ -1,0 +1,29 @@
+blink:
+  sync_module: "Home"
+  download_dir: "./clips"
+  creds_file: "./creds.json"
+  state_file: "./state.json"
+  max_clip_age_seconds: 300
+  clip_wait_seconds: 25
+  retry_wait_seconds: 15
+  auth_cooldown_seconds: 1800
+
+classifier:
+  model: "ViT-B/32"
+  pretrained: "openai"
+  sample_fps: 2
+  confidence_threshold: 0.35
+
+ntfy:
+  trigger_topic_url: "https://ntfy.sh/your-trigger-topic"
+  topic_url: "https://ntfy.sh/your-alert-topic"
+  notify_on:
+    - PERSON_AT_DOOR
+    - PERSON_GOING_IN
+    - PERSON_GOING_OUT
+    - PERSON_ACROSS_THE_WAY
+    - NEIGHBOR_ENTERING
+    - NEIGHBOR_EXITING
+    - PERSON_LEAVING_AREA
+    - PACKAGE_DELIVERY
+    - PACKAGE_PICKUP

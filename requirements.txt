@@ -1,0 +1,7 @@
+blinkpy>=0.25.9
+opencv-python
+pillow
+requests
+pyyaml
+open-clip-torch
+torch

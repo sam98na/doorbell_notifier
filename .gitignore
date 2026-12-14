@@ -1,0 +1,11 @@
+config.yaml
+creds.json
+state.json
+clips/
+labeled/
+__pycache__/
+*.pyc
+.env
+.venv/
+*.jpg
+*.mp4
